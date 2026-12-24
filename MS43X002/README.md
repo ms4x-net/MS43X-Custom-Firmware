@@ -2,9 +2,9 @@
 Release date: **24th Dec 2026**
 
 ## Downloads
-- [M54B22](https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B22.bin)
-- [M54B25](https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B25.bin)
-- [M54B30](https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B30.bin)
+- [Siemens_MS43_MS43X002_M54B22.bin](https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B22.bin)
+- [Siemens_MS43_MS43X002_M54B25.bin](https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B25.bin)
+- [Siemens_MS43_MS43X002_M54B30.bin](https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B30.bin)
 
 ## Changelog
 ### Behavior Changes
