@@ -1,5 +1,5 @@
-# MS43X001 (Initial release)
-Release date: **24th Dec 2026** // **MAPocalypse**
+# MS43X002
+Release date: **24th Dec 2026**
 
 ## Downloads
 - M54B22: https://github.com/ms4x-net/MS43X-Custom-Firmware/raw/refs/heads/main/MS43X002/firmware/Siemens_MS43_MS43X002_M54B22.bin
