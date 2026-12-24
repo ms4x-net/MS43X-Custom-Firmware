@@ -1,9 +1,9 @@
-<ADXFORMAT version="1.00" codepage="1252">
-  <!-- Written 12/06/2026 13:01:05 by TunerPro 6.00.0535.00 -->
+<ADXFORMAT version="1.01">
+  <!-- Written 12/24/2026 15:03:42 -->
   <ADXHEADER>
     <guid>4948f148-506d-4384-b7b8-364330319c5f</guid>
     <flags>0x10001</flags>
-    <objectcount>185</objectcount>
+    <objectcount>186</objectcount>
     <userversion>1.0.0</userversion>
     <author>MS4x Dev Team</author>
     <desc>Logging definition for the MS43X002 firmware.</desc>
@@ -14,6 +14,51 @@
     <monitorcmd>MONITORMACRO</monitorcmd>
     <disconnectcmd>RESETBAUDRATE</disconnectcmd>
   </ADXHEADER>
+
+  <ADXHISTOGRAM id="MAPHISTORY" idhash="0x5B85C13F" title="Manifold Pressure">
+    <rows>16</rows>
+    <cols>16</cols>
+    <xmin>0.000000</xmin>
+    <xmax>0.000000</xmax>
+    <ymin>0.000000</ymin>
+    <ymax>0.000000</ymax>
+    <rowval index="0" val="512.000000" />
+    <rowval index="1" val="704.000000" />
+    <rowval index="2" val="992.000000" />
+    <rowval index="3" val="1248.000000" />
+    <rowval index="4" val="1504.000000" />
+    <rowval index="5" val="1728.000000" />
+    <rowval index="6" val="2016.000000" />
+    <rowval index="7" val="2528.000000" />
+    <rowval index="8" val="2832.000000" />
+    <rowval index="9" val="3008.000000" />
+    <rowval index="10" val="3296.000000" />
+    <rowval index="11" val="4064.000000" />
+    <rowval index="12" val="4512.000000" />
+    <rowval index="13" val="5600.000000" />
+    <rowval index="14" val="6016.000000" />
+    <rowval index="15" val="6400.000000" />
+    <colval index="0" val="0.000000" />
+    <colval index="1" val="5.000000" />
+    <colval index="2" val="10.000000" />
+    <colval index="3" val="15.000000" />
+    <colval index="4" val="20.000000" />
+    <colval index="5" val="25.000000" />
+    <colval index="6" val="30.000000" />
+    <colval index="7" val="35.000000" />
+    <colval index="8" val="40.000000" />
+    <colval index="9" val="45.000000" />
+    <colval index="10" val="50.000000" />
+    <colval index="11" val="55.000000" />
+    <colval index="12" val="60.000000" />
+    <colval index="13" val="65.000000" />
+    <colval index="14" val="70.000000" />
+    <colval index="15" val="81.000000" />
+    <historysize>50</historysize>
+    <xidhash>0xCD44515B</xidhash>
+    <yidhash>0x86F3491B</yidhash>
+    <zidhash>0xCD7B53DB</zidhash>
+  </ADXHISTOGRAM>
 
   <ADXHISTOGRAM id="MAFHISTORY" idhash="0x5B853D3F" title="Mass Air Flow">
     <rows>16</rows>
@@ -2244,7 +2289,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="LAM1" idhash="0xAA783619" title="Short Term Fuel Trim Bank 1">
+  <ADXVALUE id="LAM1" idhash="0xAA783619" title="STFT Bank 1">
     <parentcmdidhash>0xDAA83ACD</parentcmdidhash>
     <units>STFT Bank 1 (%)</units>
     <packetoffset>0x1E</packetoffset>
@@ -2257,7 +2302,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="LAM2" idhash="0xAA782CB9" title="Short Term Fuel Trim Bank 2">
+  <ADXVALUE id="LAM2" idhash="0xAA782CB9" title="STFT Bank 2">
     <parentcmdidhash>0xDAA83ACD</parentcmdidhash>
     <units>STFT Bank 2 (%)</units>
     <packetoffset>0x1F</packetoffset>
@@ -2270,7 +2315,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="TIADFAC1" idhash="0xCACFD8AE" title="Long Term Fuel Trim Multiplicative Bank 1">
+  <ADXVALUE id="TIADFAC1" idhash="0xCACFD8AE" title="LTFT Multiplicative Bank 1">
     <parentcmdidhash>0xDAA83ACD</parentcmdidhash>
     <units>LTFT Multiplicative Bank 1 (%)</units>
     <packetoffset>0x20</packetoffset>
@@ -2283,7 +2328,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="TIADFAC2" idhash="0xCACFC20E" title="Long Term Fuel Trim Multiplicative Bank 2">
+  <ADXVALUE id="TIADFAC2" idhash="0xCACFC20E" title="LTFT Multiplicative Bank 2">
     <parentcmdidhash>0xDAA83ACD</parentcmdidhash>
     <units>LTFT Multiplicative Bank 2 (%)</units>
     <packetoffset>0x21</packetoffset>
@@ -2296,7 +2341,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="TIADADD1" idhash="0xC12470AE" title="Long Term Fuel Trim Additive Bank 1">
+  <ADXVALUE id="TIADADD1" idhash="0xC12470AE" title="LTFT Additive Bank 1">
     <flags>0x00000002</flags>
     <parentcmdidhash>0xDAA83ACD</parentcmdidhash>
     <units>LTFT Additive Bank 1 (ms)</units>
@@ -2311,7 +2356,7 @@
     </MATH>
   </ADXVALUE>
 
-  <ADXVALUE id="TIADADD2" idhash="0xC1246A0E" title="Long Term Fuel Trim Additive Bank 2">
+  <ADXVALUE id="TIADADD2" idhash="0xC1246A0E" title="LTFT Additive Bank 2">
     <flags>0x00000002</flags>
     <parentcmdidhash>0xDAA83ACD</parentcmdidhash>
     <units>LTFT Additive Bank 2 (ms)</units>
@@ -2990,19 +3035,33 @@
   </ADXMONITOR>
 
   <ADXDASHBOARD id="MAINDASH" idhash="0x7A2F048C" title="Main Dash">
-    <entrycount>12</entrycount>
-    <ADXDGENTRY gaugetype="0" itemidhash="0x86F3491B" left="0.0" top="0.0" right="24.0" bottom="50.0" arcmax="300" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0x1B9CD2D5" left="0.0" top="50.0" right="25.0" bottom="75.0" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0xE7D95B53" left="25.0" top="50.0" right="50.0" bottom="75.0" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0x6EFE471D" left="0.0" top="75.0" right="25.0" bottom="100.0" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0x315D4E06" left="25.0" top="75.0" right="50.0" bottom="100.0" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0xCD46E75B" left="50.0" top="50.0" right="75.0" bottom="75.0" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0xCD7B4C5B" left="50.0" top="70.0" right="75.0" bottom="100.0" />
-    <ADXDGENTRY gaugetype="0" itemidhash="0xCD7B53DB" left="25.0" top="0.0" right="49.0" bottom="50.0" arcmax="300" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0xAA783619" left="70.0" top="50.0" right="100.0" bottom="75.0" />
-    <ADXDGENTRY gaugetype="1" itemidhash="0xAA782CB9" left="70.0" top="70.0" right="100.0" bottom="100.0" />
-    <ADXDGENTRY gaugetype="0" itemidhash="0xCD46A91B" left="50.0" top="0.0" right="75.0" bottom="50.0" arcmax="300" />
-    <ADXDGENTRY gaugetype="0" itemidhash="0xA8A1DA99" left="75.0" top="0.0" right="100.0" bottom="50.0" arcmax="300" />
+    <bkgrndcolor>0x00808080</bkgrndcolor>
+    <entrycount>25</entrycount>
+    <ADXDGENTRY gaugetype="0" itemidhash="0x86F3491B" left="0" top="0" right="25" bottom="37" arcmax="300" bkgndcolor="0x00808080" curvaltxtcolor="0x00000000" facecolor="0x00FFFFFF" needlecolor="0x000000FF" mintickcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="0" itemidhash="0xCD46E75B" left="25" top="0" right="50" bottom="37" arcmax="300" bkgndcolor="0x00808080" curvaltxtcolor="0x00000000" facecolor="0x00FFFFFF" needlecolor="0x000000FF" mintickcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="0" itemidhash="0xCD46A91B" left="50" top="0" right="75" bottom="37" arcmax="300" bkgndcolor="0x00808080" curvaltxtcolor="0x00000000" facecolor="0x00FFFFFF" needlecolor="0x000000FF" mintickcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="0" itemidhash="0xA8A1DA99" left="75" top="0" right="100" bottom="37" arcmax="320" bkgndcolor="0x00808080" curvaltxtcolor="0x00000000" facecolor="0x00FFFFFF" needlecolor="0x000000FF" mintickcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xCD7B53DB" left="0" top="37" right="15" bottom="58" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xCD44515B" left="29" top="37" right="43" bottom="58" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xDD5C450F" left="43" top="37" right="57" bottom="58" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x5480BBF2" left="57" top="37" right="71" bottom="58" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xAA783619" left="71" top="37" right="85" bottom="58" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xAA782CB9" left="85" top="37" right="100" bottom="58" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xE7D95B53" left="0" top="58" right="15" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x1329D214" left="15" top="58" right="29" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x132A2054" left="29" top="58" right="43" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xDD5C5FAF" left="43" top="58" right="57" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xDE6A9030" left="57" top="58" right="71" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xCACFD8AE" left="71" top="58" right="85" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xCACFC20E" left="85" top="58" right="100" bottom="79" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x315D4E06" left="0" top="79" right="15" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x257E58C2" left="15" top="79" right="29" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xDE6A9030" left="29" top="79" right="43" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0x9DF71DF5" left="43" top="79" right="57" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xA6737119" left="57" top="79" right="71" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xC12470AE" left="71" top="79" right="85" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xC1246A0E" left="85" top="79" right="100" bottom="100" bordercolor="0x00000000" curvaltxtcolor="0x00000000" alarmlowcolor="0x0000FFFF" />
+    <ADXDGENTRY gaugetype="1" itemidhash="0xED306795" left="15" top="37" right="29" bottom="58" curvaltxtcolor="0x00010006" alarmlowcolor="0x00010005" />
   </ADXDASHBOARD>
 
   <ADXMACRO id="MONITORMACRO" idhash="0xD177CF5B" title="Monitor Macro" basecmdflags="0x01" repeatcount="1">
