@@ -10,7 +10,7 @@ MS43X is a custom firmware built on top of the Siemens MS430069 firmware. It is 
 Unlike earlier methods of distributing patches, each release of MS43X includes fully integrated definition files bundled with the firmware, eliminating the need for external patching.
 
 ### Changelog (Latest Version)  
-Current release: **MS43X001 (Oct 2025)**  
+Current release: **MS43X002 (DEC 2026)**  
 #### Behavior Changes  
 - Added configurable load input (MAP / MAF / Alpha-N)
 - Switched from VO (valve overlap) tables to VE (volumetric efficiency) tables
@@ -45,7 +45,7 @@ Instead of predefined VO tables, MS43X uses 16×16 VE tables. This aligns its op
 - AFR target tables support both RON98 and E85 fuels 
 
 ### Full Load Detection  
-Full load detection now triggers based on load thresholds and AFR deviations, rather than time-limited states or PVS-based logic. 
+The injection full load detection now triggers based on AFR deviations
 
 ### Electric Cooling Fan  
 The cooling fan logic now can include intake air temperature (IAT) dependency, useful for forced induction setups with external cooling systems.  
